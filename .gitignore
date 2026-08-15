@@ -20,6 +20,11 @@
 # production
 /build
 
+# hardhat
+/artifacts
+/cache
+/coverage
+
 # misc
 .DS_Store
 *.pem
